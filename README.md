@@ -1,2 +1,2 @@
 # smartcontract-002
-Staking
+Staking base mainnet (dApp-logics)
